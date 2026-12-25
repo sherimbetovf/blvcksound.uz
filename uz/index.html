@@ -1,0 +1,962 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>
+// узбекская версия живёт на /uz/: туда уходит тот, кто выбрал узбекский раньше или у кого он язык браузера
+if(/(^|\.)blvcksound\.uz$/.test(location.hostname)&&location.pathname==="/"){let l="";try{l=localStorage.getItem("lang")||""}catch(e){}
+if((l||(navigator.language||"").toLowerCase().slice(0,2))==="uz"){try{sessionStorage.setItem("ref",document.referrer||"-")}catch(e){}location.replace("/uz/"+location.search+location.hash)}}
+if(!matchMedia("(prefers-reduced-motion: reduce)").matches)document.documentElement.classList.add("intro")</script>
+<title>BLVCKSOUND REC. — Toşkentdagi ovoz yoziş studiyasi</title>
+<meta name="claude:search" content="Сайт-визитка студии звукозаписи BLVCKSOUND на русском и узбекском: услуги и цены, студия и оборудование, страница для клиентов с миксами и контакты с записью на сессию. Тёмный дизайн в стиле логотипа: чёрный фон, серебристый широкий шрифт и светящееся затмение. Похоже на одностраничный лендинг музыкальной студии.">
+<meta name="description" content="BLVCKSOUND REC. — Toşkentdagi ovoz yoziş studiyasi (ovoz yozish studiyasi, Toshkent): vokal yoziş, miksing, mastering. Narxlar, işlar, jihozlar.">
+<link rel="canonical" href="https://blvcksound.uz/uz/"><link rel="alternate" hreflang="ru" href="https://blvcksound.uz/"><link rel="alternate" hreflang="uz" href="https://blvcksound.uz/uz/"><link rel="alternate" hreflang="x-default" href="https://blvcksound.uz/">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "LocalBusiness", "@id": "https://blvcksound.uz/#studio", "name": "BLVCKSOUND REC.", "alternateName": ["BLVCKSOUND", "BLVCKSOUND RECORDS"], "description": "BLVCKSOUND REC. — Toşkentdagi ovoz yoziş studiyasi (ovoz yozish studiyasi, Toshkent): vokal yoziş, miksing, mastering. Narxlar, işlar, jihozlar.", "url": "https://blvcksound.uz/uz/", "image": "https://blvcksound.uz/assets/og.jpg", "logo": "https://blvcksound.uz/assets/icon-192.png", "telephone": ["+998 93 156-13-00", "+998 97 713-41-32"], "sameAs": ["https://t.me/blvcksoundstudio", "https://www.instagram.com/blvcksound.rec/"], "address": {"@type": "PostalAddress", "streetAddress": "Olmazor tumani, Qoraqamiş-2/3, 8-uy", "addressLocality": "Toshkent", "addressCountry": "UZ"}, "geo": {"@type": "GeoCoordinates", "latitude": 41.368683, "longitude": 69.215449}, "hasMap": "https://yandex.uz/maps/?pt=69.215449,41.368683&z=17&l=map"}</script>
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="BLVCKSOUND REC.">
+<meta property="og:title" content="BLVCKSOUND REC. — Toşkentdagi ovoz yoziş studiyasi">
+<meta property="og:description" content="Yoziş, miksing, mastering. Seansga Telegram orqali yoziling.">
+<meta property="og:url" content="https://blvcksound.uz/uz/">
+<meta property="og:image" content="https://blvcksound.uz/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/favicon.ico" sizes="48x48"><link rel="icon" type="image/png" sizes="192x192" href="/assets/icon-192.png"><link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Michroma&family=Unbounded:wght@400;600&family=Manrope:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#000;--bg2:#0b0b0c;--line:#1f1f22;--ink:#e9e9ea;--dim:#8e8e93;--silver:#a3a3a6;--glow:#fff}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Manrope,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+img,video{max-width:100%;display:block}
+[hidden]{display:none!important}
+h1,h2,h3{font-family:Unbounded,Manrope,sans-serif;font-weight:600;line-height:1.08;margin:0}
+h2{font-size:clamp(28px,4.2vw,46px);color:#fff}
+h3{font-size:19px;color:#fff}
+p{margin:0}
+.band{padding-block:clamp(56px,8vw,112px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.lead{color:var(--dim);max-width:62ch;margin-top:16px;font-size:17px}
+.brand{font-family:Michroma,sans-serif;letter-spacing:.32em;color:var(--silver);white-space:nowrap}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 26px;border-radius:999px;background:#fff;color:#000;font-weight:600;text-decoration:none;transition:box-shadow .3s}
+.btn:hover,.btn:focus-visible{box-shadow:0 0 0 1px #fff,0 0 32px 4px rgba(255,255,255,.35)}
+.ghost{background:transparent;color:#fff;border:1px solid #3a3a3e}
+:focus-visible{outline:2px solid #fff;outline-offset:3px}
+
+/* шапка */
+header{position:sticky;top:0;z-index:5;background:rgba(0,0,0,.78);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav{max-width:1240px;margin:0 auto;padding:12px max(5vw,16px);display:flex;align-items:center;gap:24px}
+nav .brand{font-size:13px;text-decoration:none;display:flex;align-items:center;gap:10px}
+nav ul{display:flex;gap:22px;list-style:none;margin:0 0 0 auto;padding:0}
+nav ul a{text-decoration:none;color:var(--dim);font-size:15px}
+nav ul a:hover{color:#fff}
+nav .btn{min-height:40px;padding:0 18px;font-size:14px}
+.lang{min-height:40px;min-width:44px;padding:0 12px;border-radius:999px;border:1px solid #3a3a3e;background:transparent;color:#fff;font:600 14px Manrope,sans-serif;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;text-decoration:none}
+@media(max-width:760px){nav ul{display:none}.lang{margin-left:auto}}
+@media(max-width:480px){nav{gap:10px}nav .brand{letter-spacing:.16em;gap:8px}nav .brand svg,nav .btn,.lang{flex:none}}
+@media(max-width:410px){nav{gap:8px}nav .brand{letter-spacing:.06em;font-size:12px;gap:7px}nav .btn{padding-left:14px;padding-right:14px}}
+
+/* первый экран */
+.hero{background:#000;display:grid;justify-items:center;padding-bottom:clamp(28px,6vh,64px)}
+/* сцена с логотипом: размер от ширины экрана (не от высоты окна) — логотип всегда по центру */
+.hero .stage{position:relative;width:100%;aspect-ratio:16/9;max-height:calc(100svh - 190px);min-height:260px;overflow:hidden}
+@media(max-aspect-ratio:1/1){.hero .stage{aspect-ratio:1/1}}
+.hero .stage img,.hero .stage video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 52%}
+.intro .hero:not(.end) .stage img{opacity:0}
+.intro .hero .cta{opacity:0;transform:translateY(8px);transition:opacity .9s ease,transform .9s ease}
+.intro .hero.done .cta{opacity:1;transform:none}
+.hero .cta{text-align:center;display:grid;gap:18px;justify-items:center;padding-inline:16px;margin-top:-8px}
+.hero .cta h1{margin:0;color:var(--dim);font:inherit;font-size:17px;letter-spacing:normal;text-transform:none}
+.hero .row{display:flex;gap:12px;flex-wrap:wrap;justify-content:center}
+
+/* услуги */
+.svc{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:1px;background:var(--line);border:1px solid var(--line);margin-top:44px}
+.svc>div{background:var(--bg);padding:28px 24px;display:grid;gap:10px;align-content:start}
+.svc .price{font-family:Unbounded,sans-serif;font-size:26px;color:#fff;margin-top:8px}
+.svc .price small{font-family:Manrope,sans-serif;font-size:14px;color:var(--dim);font-weight:400}
+.svc p{color:var(--dim);font-size:15px}
+.note{color:#5f5f64;font-size:13px;margin-top:14px}
+
+/* пакеты и прайс */
+.pkgs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:16px;margin-top:44px}
+.pkg{border:1px solid var(--line);border-radius:18px;padding:28px 26px;display:grid;gap:14px;align-content:start;background:var(--bg)}
+.pkg.pro{border-color:#8a8a90;background:linear-gradient(160deg,#18181b,#050506 70%)}
+.pkg h3{font-family:Michroma,sans-serif;font-size:20px;letter-spacing:.06em;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:baseline}
+.pkg .price{font-family:Unbounded,sans-serif;font-size:26px;color:#fff}
+.pkg ul{margin:0;padding:0;list-style:none;display:grid;gap:8px}
+.pkg li{padding-left:22px;position:relative;color:#d7d7da}
+.pkg li::before{content:"";position:absolute;left:2px;top:.6em;width:8px;height:8px;border-radius:50%;border:1.5px solid #fff}
+.pkg li.res{color:#fff;font-weight:600}
+.pkg p{color:var(--dim);font-size:15px}
+.sub{font-family:Unbounded,sans-serif;font-size:20px;margin:52px 0 8px}
+.plist{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.plist li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 20px;padding:16px 0;border-bottom:1px solid var(--line)}
+.plist b{font-family:Michroma,sans-serif;font-size:14px;letter-spacing:.05em}
+.plist span{color:var(--dim);font-size:15px;grid-column:1}
+#extra b{font-family:Manrope,sans-serif;letter-spacing:0;font-size:16px;font-weight:600}
+.plist em{font-style:normal;font-family:Unbounded,sans-serif;font-size:17px;color:#fff;grid-row:1/3;grid-column:2;align-self:center;white-space:nowrap}
+
+/* работы */
+.works{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:24px;margin-top:44px}
+.work{display:grid;gap:8px;color:#fff;text-decoration:none}
+.work .thumb{position:relative;aspect-ratio:16/9;background:#111;overflow:hidden;border:1px solid var(--line)}
+.work .thumb img,.work .thumb iframe{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border:0;transition:transform .5s ease}
+.work:hover .thumb img{transform:scale(1.03)}
+.work .play{position:absolute;inset:0;margin:auto;width:68px;height:68px;border-radius:50%;background:rgba(0,0,0,.55);border:1px solid rgba(255,255,255,.5);backdrop-filter:blur(6px)}
+.work .play::after{content:"";position:absolute;left:27px;top:21px;border-left:20px solid #fff;border-top:13px solid transparent;border-bottom:13px solid transparent}
+.work strong{font-size:18px;margin-top:6px}
+.work>span{color:var(--dim);font-size:14px}
+.work:focus-visible{outline:2px solid #fff;outline-offset:4px}
+
+/* плеер с плейлистом */
+.mp{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);margin-top:22px;border:1px solid var(--line);border-radius:22px;overflow:hidden;background:linear-gradient(160deg,#141416,#050506 65%)}
+#works .sub{margin-bottom:0}#works .sub+.works{margin-top:20px}#clips-h{margin-top:44px}
+.mp svg{fill:currentColor;display:block}
+.mp .now{padding:30px;display:flex;flex-direction:column;gap:26px;justify-content:space-between}
+.np{display:flex;gap:22px;align-items:center}.np .big{flex:none;width:132px;height:132px;border-radius:16px;border:1px solid var(--line)}
+.mp .cv,.np .big{overflow:hidden;background:#141416;display:grid;place-items:center;color:var(--dim)}.mp .cv img,.np .big img{width:100%;height:100%;object-fit:cover}.mp .cv svg{width:26px}.np .big svg{width:60px}
+.np small{color:var(--dim);font-size:13px;display:block}.np b{display:block;font:600 28px/1.15 Unbounded,sans-serif;color:#fff;margin:8px 0 6px;overflow-wrap:anywhere}.np div>span{color:#c9c9cc}
+.wf{display:flex;align-items:center;gap:3px;height:84px;cursor:pointer;touch-action:pan-y;border-radius:8px}.wf i{flex:1;background:#3a3a3e;border-radius:2px;pointer-events:none}.wf i.on{background:#fff}
+.mp .tt{display:flex;justify-content:space-between;color:var(--dim);font-size:13px;margin-top:8px;font-variant-numeric:tabular-nums}
+.mp .ct{display:flex;align-items:center;justify-content:center;gap:18px;position:relative}
+.mp .ct button{all:unset;box-sizing:border-box;cursor:pointer;display:grid;place-items:center;width:48px;height:48px;border-radius:50%;color:#fff;transition:background .2s,box-shadow .3s;-webkit-tap-highlight-color:transparent}.mp .ct button svg{width:22px}
+.mp .ct button:focus-visible,.mp li button:focus-visible{outline:2px solid #fff;outline-offset:2px}
+.mp .ct .pp{width:66px;height:66px;background:#fff;color:#000}.mp .ct .pp svg{width:28px}.mp .i2,.mp.on .i1{display:none}.mp.on .i2{display:inline}
+@media(hover:hover){.mp .ct button:hover{background:#1b1b1e}.mp .ct .pp:hover{background:#fff;box-shadow:0 0 32px 2px rgba(255,255,255,.3)}.mp li button:hover{background:#121214}}
+.mp .vo{position:absolute;right:0;display:flex;gap:10px;align-items:center;color:var(--dim)}.mp .vo svg{width:20px}.mp .ln{fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round}.mp .vo input{width:74px;accent-color:#fff;height:4px}
+.mp .ls{border-left:1px solid var(--line);padding:18px 12px;background:rgba(0,0,0,.35);display:flex;flex-direction:column}
+.mp h4{margin:4px 14px 12px;font:600 14px Manrope,sans-serif;color:var(--dim);display:flex;justify-content:space-between}
+.mp ol{list-style:none;margin:0;padding:0;overflow:auto;max-height:384px;scrollbar-width:thin;scrollbar-color:#3a3a3e transparent}
+.mp li button{all:unset;box-sizing:border-box;width:100%;cursor:pointer;display:flex;align-items:center;gap:14px;padding:9px 14px;border-radius:14px;transition:background .2s;-webkit-tap-highlight-color:transparent}.mp li button:focus-visible{outline-offset:-2px}
+.mp li.cur button{background:#1b1b1e}.mp .no{width:20px;text-align:center;color:var(--dim);font-size:14px;flex:none}.mp .cv{flex:none;width:44px;height:44px;border-radius:9px;border:1px solid var(--line)}
+.mp .nm{flex:1}.mp .nm b,.mp .nm small{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.mp .nm b{color:#fff;font-weight:600;line-height:1.35}.mp .nm small{color:var(--dim);font-size:13px}.mp .du{color:var(--dim);font-size:14px;font-variant-numeric:tabular-nums}
+.mp .eq{display:none;gap:2px;align-items:end;height:14px;justify-content:center}.mp .eq i{width:3px;background:#fff;height:60%;transform-origin:bottom}.mp .eq i:nth-child(2){height:100%}.mp .eq i:nth-child(3){height:40%}
+.mp li.cur .eq{display:flex}.mp li.cur .num{display:none}.mp.on .eq i{animation:eq .8s ease-in-out infinite alternate}.mp.on .eq i:nth-child(2){animation-delay:-.3s}.mp.on .eq i:nth-child(3){animation-delay:-.55s}
+@keyframes eq{from{transform:scaleY(.35)}to{transform:scaleY(1)}}
+@media(max-width:860px){.mp{grid-template-columns:minmax(0,1fr);border-radius:18px}.mp .now{padding:18px;gap:18px}.np{gap:14px}.np .big{width:84px;height:84px;border-radius:12px}.np b{font-size:20px;margin:4px 0}.wf{height:64px;gap:2px}.wf i:nth-child(3n){display:none}.mp .ct{gap:26px}.mp .vo{display:none}.mp .ls{border-left:0;border-top:1px solid var(--line);padding:14px 6px}.mp ol{max-height:434px}.mp li button{padding:9px 12px;gap:12px}}
+@media(prefers-reduced-motion:reduce){.mp.on .eq i{animation:none}}
+.mbr{display:none}@media(max-width:760px){.mbr{display:inline}}
+
+/* студия */
+#studio{background:var(--bg2)}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(28px,5vw,72px);align-items:center}
+@media(max-width:860px){.split{grid-template-columns:minmax(0,1fr)}}
+.gear{list-style:none;padding:0;margin:28px 0 0;display:grid;gap:0}
+.gear li{display:flex;justify-content:space-between;gap:16px;padding:14px 0;border-bottom:1px solid var(--line)}
+.gear li>span:first-child{color:#fff;font-weight:600;flex:none}
+.gear li>span:last-child{color:var(--dim);text-align:right;display:grid;gap:2px}
+.gear li>span:last-child span{color:#e6e6e8}
+.gear li small{font-size:14px;color:var(--dim)}
+@media(max-width:520px){.gear li{flex-direction:column;gap:4px}.gear li>span:last-child{text-align:left}}
+.shots{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.shot{aspect-ratio:4/5;border-radius:14px;background:radial-gradient(120% 90% at 30% 20%,#1d1d20,#070708 70%);border:1px solid var(--line);display:grid;place-items:end start;padding:16px;color:#5f5f64;font-size:13px}
+.shot:first-child{grid-row:span 2;aspect-ratio:auto}
+
+/* клиентам */
+.client{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
+@media(max-width:860px){.client{grid-template-columns:minmax(0,1fr)}}
+.player{border:1px solid var(--line);border-radius:18px;padding:22px;background:linear-gradient(180deg,#0e0e10,#050506)}
+.player .t{display:flex;justify-content:space-between;gap:12px;align-items:baseline}
+.player .t b{color:#fff;font-weight:600}
+.player .t span{color:var(--dim);font-size:14px}
+.wave{display:flex;align-items:center;gap:3px;height:64px;margin:18px 0}
+.wave i{flex:1;background:#3a3a3e;border-radius:2px}
+.wave i.on{background:#fff;box-shadow:0 0 8px rgba(255,255,255,.5)}
+.player .ctl{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.pill{font-size:13px;padding:6px 12px;border-radius:999px;border:1px solid #3a3a3e;color:var(--dim)}
+.pill.lit{border-color:#fff;color:#fff}
+.steps{list-style:none;padding:0;margin:28px 0 0;display:grid;gap:18px;counter-reset:s}
+.steps li{display:grid;grid-template-columns:36px minmax(0,1fr);gap:14px}
+.steps li::before{counter-increment:s;content:counter(s);width:36px;height:36px;border-radius:50%;border:1px solid #3a3a3e;display:grid;place-items:center;font-size:14px;color:#fff}
+.steps b{color:#fff}
+.steps p{color:var(--dim);font-size:15px}
+
+/* контакты */
+#contact{border-top:1px solid var(--line);text-align:center}
+#contact .row{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin-top:32px}
+.facts{display:flex;flex-wrap:wrap;justify-content:center;gap:12px 40px;margin-top:36px;color:var(--dim)}
+.facts b{display:block;color:#fff;font-weight:600}
+.facts a{color:inherit;text-underline-offset:3px}
+.facts>div{text-align:center}
+.soon{display:inline-block;vertical-align:middle;font:600 13px Manrope,sans-serif;padding:4px 10px;border:1px solid #3a3a3e;border-radius:999px;color:var(--dim);margin-left:8px}
+footer .soc a{color:inherit;text-underline-offset:3px;transition:color .3s}footer .soc a:hover{color:#fff}
+footer{padding:28px max(5vw,16px);border-top:1px solid var(--line);color:#5f5f64;font-size:13px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+/* ===== SCROLLYTELLING (вариант B) ===== */
+/* полоса прогресса и точки глав */
+.sbar{position:fixed;left:0;top:0;height:2px;width:100%;background:#fff;transform-origin:left;transform:scaleX(0);z-index:7;opacity:.85;pointer-events:none}
+.sdots{position:fixed;right:18px;top:50%;transform:translateY(-50%);z-index:6;display:grid;gap:16px}
+.sdots a{display:flex;align-items:center;justify-content:flex-end;gap:10px;text-decoration:none;color:var(--dim);font-size:12px;min-height:20px}
+.sdots span{opacity:0;transform:translateX(6px);transition:opacity .3s,transform .3s}
+.sdots a:hover span{opacity:1;transform:none}
+.sdots i{width:7px;height:7px;border-radius:50%;border:1px solid #6a6a70;transition:all .3s}
+.sdots a.act i{background:#fff;border-color:#fff;box-shadow:0 0 10px rgba(255,255,255,.6);transform:scale(1.25)}
+@media(max-width:1359px){.sdots{display:none}}
+html:not(.fx) .sbar,html:not(.fx) .sdots{display:none}
+
+/* появление, привязанное к прокрутке: блок проявляется ровно столько, сколько вы прокрутили (и обратно) */
+.fx [data-s]{opacity:var(--p,0);translate:0 calc((1 - var(--p,0)) * 38px + var(--py,0px))}
+
+/* первый экран: логотип слегка отъезжает и тускнеет, пока вы листаете */
+.fx .hero .stage{transform:scale(calc(1 - var(--hp,0) * .1));opacity:calc(1 - var(--hp,0) * .6);transform-origin:50% 40%}
+.fx .hero .cta{translate:0 calc(var(--hp,0) * -26px)}
+
+/* работы: обложки слегка «плывут» внутри рамки */
+.fx .work .thumb img{scale:1.12;translate:0 calc((var(--q,.5) - .5) * 9%)}
+
+/* студия: слева закреплённый заголовок, справа список; строка в центре экрана светится, остальные приглушены */
+.fx .gear li{opacity:calc(.42 + .58 * var(--g,0));transition:opacity .25s linear,background .45s ease,padding-left .45s cubic-bezier(.22,.61,.36,1),padding-right .45s cubic-bezier(.22,.61,.36,1)}
+@media(min-width:861px){
+  .fx #studio .wrap>div{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);column-gap:clamp(28px,5vw,72px);align-items:start}
+  .fx #studio .stick{position:sticky;top:110px}
+  .fx #studio .gear{margin-top:0}
+}
+
+/* «Клиентам»: плеер закреплён, шаги листаются мимо него */
+.fx .client{align-items:start}
+.fx .client .player{position:sticky;top:calc(50vh - 140px);z-index:2}
+.fx .steps{gap:0}
+.fx .steps li{min-height:30vh;align-content:start;opacity:.3;transition:opacity .5s}
+.fx .steps li:last-child{min-height:22vh}
+.fx .steps li.on{opacity:1}
+.fx .steps li.on::before{background:#fff;color:#000;border-color:#fff}
+.fx .steps li::before{transition:background .4s,color .4s,border-color .4s}
+.fx .player .pill{transition:border-color .4s,color .4s,background .4s;cursor:pointer;user-select:none;-webkit-tap-highlight-color:transparent}
+@media(hover:hover){.fx .player .pill:hover{border-color:#8a8a90;color:#fff}}
+.fx .player[data-step="1"] .pill.lit,.fx .player[data-step="2"] .pill.lit{background:rgba(255,255,255,.1)}
+@media(max-width:860px){
+  .fx .player .ctl{justify-content:center}
+  .fx .client{display:flex;flex-direction:column;gap:0;align-items:stretch}
+  .fx .client>div:first-child{display:contents}
+  .fx .client .player{order:1;top:80px;margin-top:26px;width:100%;box-shadow:0 -18px 0 0 #000,0 14px 22px -8px #000}
+  .fx .client .steps{order:2}
+  .fx .steps li{min-height:40vh}
+  .fx .steps li:last-child{min-height:30vh}
+}
+
+/* ===== АНИМАЦИИ (тест). Всё включается классом html.fx — без него сайт выглядит как основной ===== */
+/* мягкое «дыхание» света: слой поверх страницы, привязан к экрану (поэтому нет швов между секциями) */
+html.fx body::before{content:"";position:fixed;inset:-25%;z-index:2;pointer-events:none;will-change:transform;
+  background:radial-gradient(38% 30% at 18% 22%,rgba(255,255,255,.05),transparent 70%),radial-gradient(34% 28% at 82% 72%,rgba(255,255,255,.04),transparent 70%);
+  animation:fx-drift 48s ease-in-out infinite alternate}
+@keyframes fx-drift{from{transform:translate3d(-3%,-2%,0) scale(1)}to{transform:translate3d(3%,2.5%,0) scale(1.08)}}
+
+/* шапка: темнеет при прокрутке, линия под активным разделом */
+.fx header{transition:background .4s,border-color .4s}
+.fx header.scrolled{background:rgba(0,0,0,.93);border-bottom-color:#2a2a2e}
+.fx nav ul a{position:relative;transition:color .3s}
+.fx nav ul a::after{content:"";position:absolute;left:0;right:0;bottom:-7px;height:1px;background:#fff;transform:scaleX(0);transform-origin:left;transition:transform .4s cubic-bezier(.2,.7,.2,1)}
+.fx nav ul a:hover::after,.fx nav ul a.act::after{transform:scaleX(1)}
+.fx nav ul a.act{color:#fff}
+.fx .lang{transition:border-color .3s,background .3s}
+.fx .lang:hover{border-color:#fff;background:rgba(255,255,255,.08)}
+
+/* кнопки: блик и нажатие */
+.fx .btn{position:relative;overflow:hidden;transition:box-shadow .3s,transform .2s}
+.fx .btn::after{content:"";position:absolute;inset:0;pointer-events:none;transform:translateX(-130%);
+  background:linear-gradient(110deg,transparent 35%,rgba(120,120,125,.32) 50%,transparent 65%)}
+.fx .btn.ghost::after{background:linear-gradient(110deg,transparent 35%,rgba(255,255,255,.16) 50%,transparent 65%)}
+.fx .btn:hover::after{transform:translateX(130%);transition:transform .9s ease}
+.fx .btn:active{transform:scale(.97)}
+
+/* карточки */
+.fx .pkg,.fx .svc>div,.fx .player{position:relative;transition:transform .4s cubic-bezier(.2,.7,.2,1),border-color .4s,box-shadow .4s}
+@media(hover:hover){.fx .pkg:hover,.fx .player:hover{transform:translateY(-4px);border-color:#6a6a70;box-shadow:0 18px 50px -22px rgba(255,255,255,.22)}}
+.fx .pkg.pro:hover{border-color:#c8c8cc}
+.fx .pkg::before,.fx .svc>div::before,.fx .player::before{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:0;transition:opacity .4s;
+  background:radial-gradient(260px circle at var(--mx,50%) var(--my,50%),rgba(255,255,255,.085),transparent 70%)}
+.fx .pkg:hover::before,.fx .svc>div:hover::before,.fx .player:hover::before{opacity:1}
+.fx .work .thumb{transition:border-color .4s,box-shadow .4s}
+.fx .work:hover .thumb{border-color:#7a7a80;box-shadow:0 16px 46px -22px rgba(255,255,255,.3)}
+.fx .work .play{transition:transform .4s cubic-bezier(.2,.7,.2,1),background .4s}
+.fx .work:hover .play{transform:scale(1.1);background:rgba(0,0,0,.3)}
+.fx .plist li,.fx .gear li{transition:background .45s ease,padding-left .45s cubic-bezier(.22,.61,.36,1),padding-right .45s cubic-bezier(.22,.61,.36,1);-webkit-tap-highlight-color:transparent}
+@media(hover:hover){.fx .plist li:hover,.fx .gear li:hover{background:rgba(255,255,255,.035);padding-left:12px;padding-right:12px}}
+@media(hover:none){.fx .plist li,.fx .gear li{cursor:pointer}}   /* без этого iPhone не отдаёт касание строки в click */
+.fx .plist li.tap,.fx .gear li.tap{background:rgba(255,255,255,.05);padding-left:12px;padding-right:12px}
+.fx .plist em,.fx .pkg .price{font-variant-numeric:tabular-nums}
+
+/* волна «плеера» */
+.fx .wave i{transform:scaleY(0);transition:transform .7s cubic-bezier(.2,.8,.2,1) calc(var(--i)*18ms),background .25s,box-shadow .25s}
+.fx .wave.in i{transform:none}
+.fx .wave.play i{animation:fx-bob var(--t,1.4s) ease-in-out infinite;animation-delay:calc(var(--i)*-70ms)}
+@keyframes fx-bob{0%,100%{transform:scaleY(1)}50%{transform:scaleY(var(--s,.6))}}
+
+
+
+/* плашка теста */
+.fxbar{position:fixed;left:12px;bottom:12px;z-index:30;display:flex;flex-wrap:wrap;gap:8px;max-width:calc(100vw - 24px)}
+.fxbadge{font:600 12px/1 Manrope,sans-serif;padding:10px 14px;border-radius:999px;border:1px solid #4a4a50;background:rgba(10,10,12,.9);color:#fff;cursor:pointer;backdrop-filter:blur(8px)}
+.fxbadge small{font-weight:400;color:var(--dim)}
+@media(prefers-reduced-motion:reduce){.fxbadge{cursor:default}}
+/* ===== ПАРАЛЛАКС (включается классом html.px) ===== */
+.px [data-px]:not([data-s]){translate:0 var(--py,0px)}
+.px .hero .stage img,.px .hero .stage video{scale:1.14;translate:0 var(--hy,0px);will-change:translate}
+.px .work .thumb img{scale:1.2;translate:0 var(--iy,0px)}
+.px .band{position:relative;overflow:clip}
+.px .band>.wrap{position:relative;z-index:1}
+.px .band::before{content:attr(data-word);position:absolute;top:6%;left:-1vw;z-index:0;pointer-events:none;white-space:nowrap;
+  font:600 clamp(110px,24vw,380px)/1 Unbounded,sans-serif;letter-spacing:-.02em;color:transparent;-webkit-text-stroke:1px rgba(255,255,255,.075);
+  translate:0 var(--bw,0px);will-change:translate}
+.px .band:nth-of-type(even)::before{left:auto;right:-1vw}
+</style>
+</head>
+<body>
+<header>
+  <nav aria-label="Главное меню">
+    <a class="brand" href="#top" aria-label="BLVCKSOUND — наверх">
+      <svg width="22" height="22" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="13" fill="none" stroke="#fff" stroke-width="5"/><path d="M6 50 58 14" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/></svg>
+      BLVCKSOUND
+    </a>
+    <ul>
+      <li><a href="#services">Xizmatlar</a></li>
+      <li><a href="#works">Işlar</a></li>
+      <li><a href="#studio">Studiya</a></li>
+      <li><a href="#clients">Mijozlarga</a></li>
+      <li><a href="#contact">Aloqa</a></li>
+    </ul>
+    <a class="lang" id="lang" href="/" hreflang="ru" role="button" aria-label="Язык: русский">RU</a>
+    <a class="btn" href="#contact">Yoziliş</a>
+  </nav>
+</header>
+
+<main id="top">
+  <section class="hero" aria-label="BLVCKSOUND">
+    <div class="stage">
+      <img src="/assets/intro-end.jpg" alt="Логотип BLVCKSOUND: серебристые буквы и светящееся затмение вместо O">
+      <video id="intro" muted playsinline preload="auto" poster="/assets/intro-start.jpg" aria-hidden="true" hidden>
+        <source src="/assets/intro-1080.mp4" type="video/mp4">
+      </video>
+    </div>
+    <div class="cta">
+      <h1>Toşkentdagi ovoz yoziş studiyasi. Yoziş, miksing, mastering.</h1>
+      <div class="row">
+        <a class="btn" href="#contact">Seansga yoziliş</a>
+        <a class="btn ghost" href="#clients">Men mijozman — mikslarim</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="services">
+    <div class="wrap">
+      <h2>Xizmatlar va narxlar</h2>
+      <p class="lead">Yoziş uçun minusingiz bilan kelişingiz kifoya. Minus bilan kelding — tayyor trek bilan ketding.</p>
+      <div class="pkgs" id="pkgs"></div>
+      <h3 class="sub">Alohida xizmatlar</h3>
+      <ul class="plist" id="plist"></ul>
+      <h3 class="sub">Qöşimça</h3>
+      <ul class="plist" id="extra"></ul>
+    </div>
+  </section>
+
+  <section class="band" id="works">
+    <div class="wrap">
+      <h2>Işlar</h2>
+      <p class="lead">Studiyamizdan ötgan treklar.</p>
+      <h3 class="sub" id="clips-h" hidden>Kliplar</h3>
+      <div class="works" id="works-list"></div>
+      <h3 class="sub" id="music-h" hidden>Musiqa</h3>
+      <div class="mp" id="mp" hidden>
+        <div class="now">
+          <div class="np"><span class="big" id="mp-cv"></span><div><small id="mp-st">Studiya pleylisti</small><b id="mp-t"></b><span id="mp-a"></span></div></div>
+          <div><div class="wf" id="mp-w" role="slider" tabindex="0" aria-label="Перемотка" aria-valuemin="0"></div><div class="tt"><span id="mp-c">0:00</span><span id="mp-x"><span>parça</span></span><span id="mp-d">0:00</span></div></div>
+          <div class="ct">
+            <button type="button" id="mp-prev" aria-label="Предыдущий трек"><svg viewBox="0 0 24 24"><path d="M6 5h2.4v14H6zM20 5v14L9.5 12z"/></svg></button>
+            <button type="button" id="mp-play" class="pp" aria-label="Слушать"><svg viewBox="0 0 24 24"><path class="i1" d="M8 5v14l11.5-7z"/><path class="i2" d="M7 5h3.6v14H7zM13.4 5H17v14h-3.6z"/></svg></button>
+            <button type="button" id="mp-next" aria-label="Следующий трек"><svg viewBox="0 0 24 24"><path d="M15.6 5H18v14h-2.4zM4 5v14l10.5-7z"/></svg></button>
+            <label class="vo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" class="ln"/></svg><input type="range" id="mp-v" min="0" max="100" value="100" aria-label="Громкость"></label>
+          </div>
+        </div>
+        <div class="ls"><h4><span>Pleylist</span><span id="mp-n"></span></h4><ol id="mp-l"></ol></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="studio">
+    <div class="wrap">
+      <div>
+        <h2>Studiya</h2>
+        <p class="lead">Akustik işlov berilgan nazorat xonasi, ijroçi uçun joy va uzoq seanslar uçun sokin muhit.</p>
+        <ul class="gear" id="gear"></ul>
+      </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="clients">
+    <div class="wrap client">
+      <div>
+        <h2>Mikslaringiz — bitta havolada</h2>
+        <p class="lead">Seansdan söng treklaringizga şaxsiy havola olasiz. U orqali bir marta kiriş yaratasiz, keyin telefon va parol bilan kirasiz.</p>
+        <ol class="steps">
+          <li><div><b>Brauzerda tinglang</b><p>Trekning barça versiyalari bir joyda — yuklab olmasdan va messenjer siqişisiz.</p></div></li>
+          <li><div><b>Töliq sifatda yuklab oling</b><p>Reliz, platformalar va jamoaga yuboriş uçun WAV va MP3.</p></div></li>
+          <li><div><b>Özingiz ulaşing</b><p>Faqat tinglaş uçun ommaviy havolani yoqing — menejer yoki leybl uçun. Kerak bölmaganda öçiring.</p></div></li>
+        </ol>
+      </div>
+      <div class="player" aria-label="Пример страницы проекта">
+        <div class="t"><b>Trek nomi — mix v3</b><span>4:20</span></div>
+        <div class="wave" id="wave" aria-hidden="true"></div>
+        <div class="ctl">
+          <span class="pill lit">Tinglaş</span>
+          <span class="pill">WAV yuklab oliş</span>
+          <span class="pill">Maxfiy</span>
+        </div>
+        <p class="note">Loyiha sahifasi şunday körinadi — namuna.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="contact">
+    <div class="wrap">
+      <h2>Seansga yoziling</h2>
+      <p class="lead" style="margin-inline:auto">Telegramda yozing: qanday loyiha, neçta trek va qulay sanalar. Javob beramiz va vaqt tanlaymiz.</p>
+      <div class="row" id="ct-row"></div>
+      <div class="facts" id="ct-facts"></div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <span class="brand">BLVCKSOUND</span>
+  <span class="soc" id="ct-soc"></span>
+  <span>© <span id="yr"></span> BLVCKSOUND RECORDS · blvcksound.uz</span>
+</footer>
+
+<script type="application/json" id="site-data">{"clips":[{"yt":"MhcsMxwkWNg","artist":"Mahmood.Uz","title":"Sargardon","date":"2026-12-08","kind":"Клип","img":"c-sargardon.jpg"},{"yt":"5ipVe-nIm9k","artist":"Mahmood.Uz","title":"Qadamma-qadam","date":"2026-09-02","kind":"Аудио","img":"c-qadamma-qadam.jpg"},{"yt":"gkw3gRRwr-Y","artist":"Mahmood.Uz","title":"Audio tasma","date":"2026-07-08","kind":"Аудио","img":"c-audio-tasma.jpg"}],"pkgs":[{"name":"START","price":"590 000 сум","pro":false,"items":[{"ru":"До 2 часов записи","uz":"2 soatgaça yoziş"},{"ru":"Базовая обработка вокала","uz":"Vokalga asosiy işlov"},{"ru":"Сведение с вашим минусом","uz":"Minusingiz bilan miksing"},{"ru":"Мастеринг","uz":"Mastering"}],"desc":{"ru":"Для тех, кому нужна качественная запись без детального тюна.","uz":"Batafsil tyuningsiz sifatli yozuv kerak bölganlar uçun."}},{"name":"PRO","price":"950 000 сум","pro":true,"items":[{"ru":"До 2 часов записи","uz":"2 soatgaça yoziş"},{"ru":"Чистка вокала","uz":"Vokalni tozalaş"},{"ru":"Auto-Tune","uz":""},{"ru":"Коррекция нот и тайминга","uz":"Nota va taymingni töğrilaş"},{"ru":"Профессиональная обработка вокала","uz":"Vokalga professional işlov"},{"ru":"Сведение + мастеринг","uz":"Miksing + mastering"}],"desc":{"ru":"Для тех, кто хочет полностью подготовленный вокал и готовый релиз.","uz":"Töliq tayyorlangan vokal va tayyor reliz istaganlar uçun."}}],"plist":[{"name":{"ru":"RECORD ONLY","uz":""},"desc":{"ru":"Только запись, до 2 часов","uz":"Faqat yoziş, 2 soatgaça"},"price":"300 000 сум"},{"name":{"ru":"MIX","uz":""},"desc":{"ru":"Полное сведение готового проекта","uz":"Tayyor loyihani töliq miksing"},"price":"500 000 сум"},{"name":{"ru":"MIX PRO","uz":""},"desc":{"ru":"Детальное сведение сложных проектов","uz":"Murakkab loyihalarni batafsil miksing"},"price":"700 000 сум"},{"name":{"ru":"MASTER","uz":""},"desc":{"ru":"Финальный мастеринг готового микса","uz":"Tayyor miksni yakuniy mastering"},"price":"200 000 сум"},{"name":{"ru":"CLEAN","uz":""},"desc":{"ru":"Чистка и подготовка вокала","uz":"Vokalni tozalaş va tayyorlaş"},"price":"250 000 сум"},{"name":{"ru":"TUNE","uz":""},"desc":{"ru":"Auto-Tune и коррекция вокала","uz":"Auto-Tune va vokalni töğrilaş"},"price":"350 000 сум"},{"name":{"ru":"CLEAN + TUNE","uz":""},"desc":{"ru":"Полная подготовка вокала","uz":"Vokalni töliq tayyorlaş"},"price":"450 000 сум"},{"name":{"ru":"VOCAL PRODUCTION","uz":""},"desc":{"ru":"Глубокая работа над вокалом","uz":"Vokal ustida çuqur işlaş"},"price":"500 000 сум"}],"extra":[{"name":{"ru":"Дополнительный час","uz":"Qöşimça soat"},"desc":{"ru":"","uz":""},"price":"300 000 сум"},{"name":{"ru":"Дополнительный раунд правок","uz":"Qöşimça tuzatişlar bosqiçi"},"desc":{"ru":"","uz":""},"price":"150 000 сум"},{"name":{"ru":"Срочная работа","uz":"Şoşilinç iş"},"desc":{"ru":"","uz":""},"price":"+30%"}],"gear":[{"name":{"ru":"Аудиоинтерфейс","uz":"Audiointerfeys"},"lines":[{"ru":"Universal Audio Apollo Twin X DUO Gen 2","uz":""}]},{"name":{"ru":"Микрофон","uz":"Mikrofon"},"lines":[{"ru":"Neumann TLM 103 mt Studio Set","uz":""}]},{"name":{"ru":"Мониторы","uz":"Monitorlar"},"lines":[{"ru":"Kali Audio IN-8 2nd Wave","uz":""}]},{"name":{"ru":"Наушники","uz":"Quloqçinlar"},"lines":[{"ru":"beyerdynamic DT 990 PRO, 250 Ом","uz":"beyerdynamic DT 990 PRO, 250 Om"},{"ru":"Audio-Technica ATH-M50x","uz":""}]},{"name":{"ru":"MIDI-клавиатура","uz":"MIDI-klaviatura"},"lines":[{"ru":"Nektar Impact LX61+","uz":""}]},{"name":{"ru":"Калибровка комнаты","uz":"Xona kalibrovkasi"},"lines":[{"ru":"Sonarworks SoundID Reference for Speakers & Headphones & Microphone","uz":""}]},{"name":{"ru":"DAW","uz":""},"lines":[{"ru":"Steinberg Cubase Pro 15","uz":""},{"ru":"~лицензия","uz":"~litsenziya"}]}],"contacts":{"tg":["fenomvn","pazhieuz"],"channel":"blvcksoundstudio","insta":"blvcksound.rec","phones":["+998 93 156-13-00","+998 97 713-41-32"],"addr":{"ru":"Ташкент, Алмазарский район, Каракамыш-2/3, дом 8","uz":"Toşkent, Olmazor tumani, Qoraqamiş-2/3, 8-uy"},"hours":{"ru":"по записи","uz":"oldindan yoziliş böyiça"},"map":"https://yandex.uz/maps/?pt=69.215449,41.368683&z=17&l=map"},"music":[{"artist":"Zamonaviy Shoir","title":"Afsus","src":"m-b4699100552f77166e0c.mp3","img":"","dur":45.0,"full":false,"peaks":[0,0,0,2,3,5,5,1,4,10,10,10,3,4,17,10,18,10,3,18,26,33,27,6,15,27,31,35,7,4,29,28,23,13,8,22,22,21,20,4,13,30,71,38,22,23,79,32,77,36,68,71,46,72,34,17,70,39,67,41,26,64,76,41,78,30,21,75,42,77,46,42,100,41,74,30,28,31,78,20,80,37,66,71,43,71,46,20,19,3]}]}</script>
+<script>
+{
+  // Всё содержимое (клипы, музыка, прайс, оборудование, контакты) — из админки mix.blvcksound.uz → «Сайт». Здесь только показ.
+  const S = JSON.parse(document.getElementById("site-data").textContent), $ = id => document.getElementById(id);
+  const XUZ = {};                                               // переводы из админки: русский текст → узбекский
+  const esc = t => String(t).replace(/[&<>"']/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"})[c]);
+  const T = o => { if (o.uz) XUZ[o.ru] = o.uz; return esc(o.ru); };
+  const price = p => { if (/сум/.test(p)) XUZ[p] = p.replace(/сум/g, "söm"); return esc(p); };
+  let stopMusic = () => {};
+  const closeClips = keep => { for (const o of document.querySelectorAll(".work .thumb[data-cover]")) if (o !== keep) { o.innerHTML = o.dataset.cover; delete o.dataset.cover; } };
+
+  const name = c => (c.artist ? c.artist + " — " : "") + c.title;
+  $("works-list").innerHTML = S.clips.map(c =>
+    `<a class="work" href="https://youtu.be/${c.yt}" target="_blank" rel="noopener" data-yt="${c.yt}" data-title="${esc(name(c))}">
+      <div class="thumb">${c.img ? `<img src="/media/${c.img}" alt="${esc(name(c))}" loading="lazy">` : ""}<span class="play" aria-hidden="true"></span></div>
+      <strong>${esc(name(c))}</strong>
+      <span><span>${c.kind}</span> · ${c.date.split("-").reverse().join(".")} · YouTube</span>
+    </a>`).join("");
+  $("works-list").hidden = !S.clips.length;
+  if (!S.clips.length && !S.music.length) $("works").hidden = true;
+
+  const pkgs = S.pkgs, rows = l => l.map(x => `<li><b>${T(x.name)}</b>${x.desc.ru ? `<span>${T(x.desc)}</span>` : ""}<em>${price(x.price)}</em></li>`).join("");
+  $("pkgs").innerHTML = pkgs.map(x =>
+    `<div class="pkg ${x.pro ? "pro" : ""}"><h3><span>${esc(x.name)}</span><span class="price">${price(x.price)}</span></h3>
+     <ul>${x.items.map(i => `<li>${T(i)}</li>`).join("")}<li class="res">Готовый трек WAV / MP3</li></ul><p>${T(x.desc)}</p></div>`).join("");
+  for (const k of ["plist", "extra"]) { $(k).innerHTML = rows(S[k]); if (!S[k].length) $(k).hidden = $(k).previousElementSibling.hidden = true; }
+
+  const small = o => ({ru: o.ru.slice(1).trim(), uz: o.uz.replace(/^~/, "").trim()});      // «~» в начале строки — мелким шрифтом
+  $("gear").innerHTML = S.gear.map(g => `<li><span>${T(g.name)}</span><span>${g.lines.map(x => x.ru[0] === "~" ? `<small>${T(small(x))}</small>` : `<span>${T(x)}</span>`).join("")}</span></li>`).join("");
+
+  // контакты
+  const K = S.contacts, ext = 'target="_blank" rel="noopener"';
+  $("ct-row").innerHTML = K.tg.map((u, i) => `<a class="btn${i ? " ghost" : ""}" href="https://t.me/${u}" ${ext}>Telegram @${u}</a>`).join("");
+  const halves = t => { const p = t.split(", "); return p.length > 2 ? [p.slice(0, 2).join(", ") + ",", p.slice(2).join(", ")] : [t, ""]; };   // на телефоне адрес в две строки
+  const a = halves(K.addr.ru), b = halves(K.addr.uz);
+  const addr = a[1] && (!K.addr.uz || b[1]) ? T({ru: a[0], uz: b[0]}) + '<br class="mbr"> <span>' + T({ru: a[1], uz: b[1]}) + "</span>" : T(K.addr);
+  if (K.channel) XUZ["Telegram-канал @" + K.channel] = "Telegram-kanal @" + K.channel;
+  $("ct-facts").innerHTML = [
+    ["Телефон", K.phones.map(p => `<a href="tel:${p.replace(/[^+\d]/g, "")}">${esc(p)}</a>`).join("<br>")],
+    ["Адрес", (K.addr.ru ? addr : "") + (K.map ? (K.addr.ru ? "<br>" : "") + `<a href="${esc(K.map)}" ${ext}>Открыть на карте</a>` : "")],
+    ["Соцсети", [K.insta && `<a href="https://www.instagram.com/${K.insta}/" ${ext}>Instagram @${K.insta}</a>`, K.channel && `<a href="https://t.me/${K.channel}" ${ext}>Telegram-канал @${K.channel}</a>`].filter(Boolean).join("<br>")],
+    ["Время работы", T(K.hours)]
+  ].filter(x => x[1]).map(([h, v]) => `<div><b>${h}</b>${v}</div>`).join("");
+  $("ct-soc").innerHTML = [K.channel && `<a href="https://t.me/${K.channel}" ${ext}>Telegram-канал</a>`, K.insta && `<a href="https://www.instagram.com/${K.insta}/" ${ext}>Instagram</a>`].filter(Boolean).join(" · ");
+
+  // Музыка: плеер с плейлистом
+  if (S.music.length) {
+    $("clips-h").hidden = !S.clips.length; $("music-h").hidden = $("mp").hidden = false;
+    const M = S.music, mp = $("mp"), w = $("mp-w"), au = new Audio(); au.preload = "none";
+    const RING = '<svg viewBox="0 0 64 64" aria-hidden="true"><g fill="none" stroke="currentColor"><circle cx="32" cy="32" r="13" stroke-width="4"/><path d="M8 48 56 16" stroke-width="2.5"/></g></svg>';
+    const cover = m => m.img ? `<img src="/media/${m.img}" alt="" loading="lazy">` : RING;
+    const fmt = t => Math.floor(t / 60) + ":" + String(Math.floor(t % 60)).padStart(2, "0");
+    const N = M.length, word = N % 10 === 1 && N % 100 !== 11 ? "трек" : N % 10 > 1 && N % 10 < 5 && (N % 100 < 12 || N % 100 > 14) ? "трека" : "треков";
+    XUZ[N + " " + word] = N + " ta trek"; $("mp-n").textContent = N + " " + word;
+    $("mp-l").innerHTML = M.map((m, i) => `<li><button type="button"><span class="no"><span class="num">${i + 1}</span><span class="eq"><i></i><i></i><i></i></span></span><span class="cv">${cover(m)}</span><span class="nm"><b>${esc(m.title)}</b><small>${esc(m.artist)}</small></span><span class="du">${fmt(m.dur)}</span></button></li>`).join("");
+    const li = [...$("mp-l").children]; let cur = -1, bars = [];
+    const len = () => isFinite(au.duration) && au.duration > 0 ? au.duration : M[cur].dur;
+    const draw = () => { const t = au.currentTime, d = len(), h = Math.round(t / d * bars.length);
+      bars.forEach((x, i) => x.classList.toggle("on", i < h)); $("mp-c").textContent = fmt(t); $("mp-d").textContent = fmt(d);
+      w.setAttribute("aria-valuemax", Math.round(d)); w.setAttribute("aria-valuenow", Math.round(t)); w.setAttribute("aria-valuetext", fmt(t)); };
+    const load = i => {
+      cur = (i + N) % N; const m = M[cur]; au.src = "/media/" + m.src;
+      $("mp-t").textContent = m.title; $("mp-a").textContent = m.artist; $("mp-cv").innerHTML = cover(m); $("mp-x").hidden = m.full;
+      w.innerHTML = (m.peaks.length ? m.peaks : Array(90).fill(40)).map(p => `<i style="height:${Math.max(5, p)}%"></i>`).join(""); bars = [...w.children];
+      li.forEach((x, k) => { x.classList.toggle("cur", k === cur); x.firstChild.setAttribute("aria-current", k === cur); });
+      const l = $("mp-l"), r = li[cur]; if (r.offsetTop - l.offsetTop < l.scrollTop || r.offsetTop - l.offsetTop + r.offsetHeight > l.scrollTop + l.clientHeight) l.scrollTop = r.offsetTop - l.offsetTop - 60;
+      if ("mediaSession" in navigator && window.MediaMetadata) navigator.mediaSession.metadata = new MediaMetadata({title: m.title, artist: m.artist, album: "BLVCKSOUND", artwork: m.img ? [{src: new URL("/media/" + m.img, location.href).href}] : []});
+      draw();
+    };
+    const play = i => { if (i !== undefined) load(i); closeClips(); au.play().catch(() => {}); };
+    const seek = t => { const d = len(), go = () => { au.currentTime = Math.max(0, Math.min(d - .2, t)); draw(); }; if (au.readyState) go(); else { au.addEventListener("loadedmetadata", go, {once: true}); play(); } };
+    const state = on => { mp.classList.toggle("on", on); $("mp-play").setAttribute("aria-label", on ? "Пауза" : "Слушать"); };
+    stopMusic = () => au.pause();
+    au.addEventListener("play", () => hit("click", "music"), {once: true});
+    au.addEventListener("play", () => state(true)); au.addEventListener("pause", () => state(false));
+    au.addEventListener("timeupdate", draw); au.addEventListener("loadedmetadata", draw);
+    au.addEventListener("ended", () => { if (cur < N - 1) play(cur + 1); else { load(0); state(false); } });
+    $("mp-play").addEventListener("click", () => au.paused ? play() : au.pause());
+    $("mp-next").addEventListener("click", () => play(cur + 1));
+    const back = () => au.currentTime > 3 ? seek(0) : play(cur - 1); $("mp-prev").addEventListener("click", back);
+    li.forEach((x, i) => x.firstChild.addEventListener("click", () => i !== cur ? play(i) : au.paused ? play() : au.pause()));
+    const at = e => { const r = w.getBoundingClientRect(); return Math.max(0, Math.min(1, (e.clientX - r.left) / r.width)) * len(); };
+    let drag = false;
+    w.addEventListener("pointerdown", e => { if (e.button) return; drag = true; w.setPointerCapture(e.pointerId); if (e.pointerType === "mouse") seek(at(e)); });
+    w.addEventListener("pointermove", e => { if (drag && au.readyState) seek(at(e)); });
+    w.addEventListener("pointerup", e => { if (drag && e.pointerType !== "mouse") seek(at(e)); drag = false; }); w.addEventListener("pointercancel", () => drag = false);
+    w.addEventListener("keydown", e => { const k = {ArrowRight: 5, ArrowLeft: -5}[e.key]; if (k) { e.preventDefault(); seek(au.currentTime + k); } });
+    $("mp-v").addEventListener("input", e => au.volume = e.target.value / 100);
+    if ("mediaSession" in navigator) for (const [k, f] of [["previoustrack", back], ["nexttrack", () => play(cur + 1)]]) try { navigator.mediaSession.setActionHandler(k, f); } catch (e) {}
+    load(0);
+  }
+
+  const wave = document.getElementById("wave");
+  wave.innerHTML = Array.from({length: 56}, (_, i) => {
+    const h = 18 + Math.round(78 * Math.abs(Math.sin(i * 0.55) * Math.cos(i * 0.17)));
+    return `<i class="${i < 21 ? "on" : ""}" style="height:${h}%"></i>`;
+  }).join("");
+
+  document.getElementById("yr").textContent = new Date().getFullYear();
+
+  // Языки: русский в HTML, узбекский (латиница) — словарём по тексту. Выбор запоминается; по умолчанию — язык браузера.
+  const UZ = {
+    "Услуги": "Xizmatlar", "Студия": "Studiya", "Клиентам": "Mijozlarga", "Контакты": "Aloqa",
+    "Записаться": "Yoziliş", "Работы": "Işlar",
+    "Треки, которые прошли через студию.": "Studiyamizdan ötgan treklar.",
+    "Клип": "Klip", "Аудио": "Audio", "Клипы": "Kliplar", "Музыка": "Musiqa", "Плейлист": "Pleylist", "Плейлист студии": "Studiya pleylisti", "отрывок": "parça",
+    "Студия звукозаписи в Ташкенте. Запись, сведение, мастеринг.": "Toşkentdagi ovoz yoziş studiyasi. Yoziş, miksing, mastering.",
+    "Записаться на сессию": "Seansga yoziliş",
+    "Я клиент — мои миксы": "Men mijozman — mikslarim",
+    "От первой записи вокала до готового мастера, который звучит одинаково в наушниках, в машине и на стримингах.":
+      "Vokalni birinçi yozişdan tortib quloqçinda, maşinada va striming platformalarida bir xil yangraydigan tayyor masteringgaça.",
+    "Услуги и цены": "Xizmatlar va narxlar",
+    "Для записи достаточно прийти со своим минусом. Пришёл с минусом — ушёл с готовым треком.": "Yoziş uçun minusingiz bilan kelişingiz kifoya. Minus bilan kelding — tayyor trek bilan ketding.",
+    "Отдельные услуги": "Alohida xizmatlar", "Дополнительно": "Qöşimça",
+    "До 2 часов записи": "2 soatgaça yoziş", "Базовая обработка вокала": "Vokalga asosiy işlov", "Сведение с вашим минусом": "Minusingiz bilan miksing",
+    "Мастеринг": "Mastering", "Чистка вокала": "Vokalni tozalaş", "Коррекция нот и тайминга": "Nota va taymingni töğrilaş",
+    "Профессиональная обработка вокала": "Vokalga professional işlov", "Сведение + мастеринг": "Miksing + mastering", "Готовый трек WAV / MP3": "Tayyor trek WAV / MP3",
+    "Для тех, кому нужна качественная запись без детального тюна.": "Batafsil tyuningsiz sifatli yozuv kerak bölganlar uçun.",
+    "Для тех, кто хочет полностью подготовленный вокал и готовый релиз.": "Töliq tayyorlangan vokal va tayyor reliz istaganlar uçun.",
+    "Только запись, до 2 часов": "Faqat yoziş, 2 soatgaça", "Полное сведение готового проекта": "Tayyor loyihani töliq miksing",
+    "Детальное сведение сложных проектов": "Murakkab loyihalarni batafsil miksing", "Финальный мастеринг готового микса": "Tayyor miksni yakuniy mastering",
+    "Чистка и подготовка вокала": "Vokalni tozalaş va tayyorlaş", "Auto-Tune и коррекция вокала": "Auto-Tune va vokalni töğrilaş",
+    "Полная подготовка вокала": "Vokalni töliq tayyorlaş", "Глубокая работа над вокалом": "Vokal ustida çuqur işlaş",
+    "Дополнительный час": "Qöşimça soat", "Дополнительный раунд правок": "Qöşimça tuzatişlar bosqiçi", "Срочная работа": "Şoşilinç iş",
+    "590 000 сум": "590 000 söm", "950 000 сум": "950 000 söm", "300 000 сум": "300 000 söm", "500 000 сум": "500 000 söm",
+    "700 000 сум": "700 000 söm", "200 000 сум": "200 000 söm", "250 000 сум": "250 000 söm", "350 000 сум": "350 000 söm",
+    "450 000 сум": "450 000 söm", "150 000 сум": "150 000 söm",
+    "от 150 000 сум/час": "150 000 sömdan / soat", "от 500 000 сум/трек": "500 000 sömdan / trek",
+    "от 250 000 сум/трек": "250 000 sömdan / trek", "от 900 000 сум/трек": "900 000 sömdan / trek",
+    "Цены на сайте примерные — замените своими.": "Saytdagi narxlar taxminiy — özingiznikiga almaştiring.",
+    "Контрольная комната с акустической обработкой, место для артиста и спокойная атмосфера для долгих сессий.":
+      "Akustik işlov berilgan nazorat xonasi, ijroçi uçun joy va uzoq seanslar uçun sokin muhit.",
+    "Аудиоинтерфейс": "Audiointerfeys", "Мониторы": "Monitorlar", "Микрофон": "Mikrofon", "Наушники": "Quloqçinlar",
+    "Калибровка комнаты": "Xona kalibrovkasi", "MIDI-клавиатура": "MIDI-klaviatura", "USB / MIDI, 61 клавиша": "USB / MIDI, 61 klaviş", "пара": "juft", "лицензия": "litsenziya", "+ Apollo Monitor Correction Add-on": "+ Apollo Monitor Correction Add-on", "beyerdynamic DT 990 PRO, 250 Ом": "beyerdynamic DT 990 PRO, 250 Om", "Остальное оборудование": "Boşqa jihozlar",
+    "дополнить список": "röyxatni töldiriş",
+    "Фото контрольной комнаты": "Nazorat xonasi surati", "Фото рабочего места": "Iş joyi surati", "Фото вокальной зоны": "Vokal zonasi surati",
+    "Ваши миксы — по одной ссылке": "Mikslaringiz — bitta havolada",
+    "После сессии вы получаете личную ссылку на свои треки. Один раз создаёте по ней вход, дальше — телефон и пароль.":
+      "Seansdan söng treklaringizga şaxsiy havola olasiz. U orqali bir marta kiriş yaratasiz, keyin telefon va parol bilan kirasiz.",
+    "Слушайте прямо в браузере": "Brauzerda tinglang",
+    "Все версии трека в одном месте, без скачивания и сжатия мессенджеров.": "Trekning barça versiyalari bir joyda — yuklab olmasdan va messenjer siqişisiz.",
+    "Скачивайте в полном качестве": "Töliq sifatda yuklab oling",
+    "WAV и MP3 для релиза, площадок и отправки команде.": "Reliz, platformalar va jamoaga yuboriş uçun WAV va MP3.",
+    "Делитесь сами": "Özingiz ulaşing",
+    "Включите публичную ссылку только для прослушивания — для менеджера или лейбла. Выключите, когда не нужно.":
+      "Faqat tinglaş uçun ommaviy havolani yoqing — menejer yoki leybl uçun. Kerak bölmaganda öçiring.",
+    "Название трека — mix v3": "Trek nomi — mix v3",
+    "Слушать": "Tinglaş", "Скачать WAV": "WAV yuklab oliş", "Приватный": "Maxfiy",
+    "Так выглядит страница проекта — пример.": "Loyiha sahifasi şunday körinadi — namuna.",
+    "Запишитесь на сессию": "Seansga yoziling",
+    "Напишите в Telegram: какой проект, сколько треков и удобные даты. Ответим и подберём время.":
+      "Telegramda yozing: qanday loyiha, neçta trek va qulay sanalar. Javob beramiz va vaqt tanlaymiz.",
+    "Написать в Telegram": "Telegramda yoziş",
+    "Адрес": "Manzil", "Телефон": "Telefon", "Скоро": "Tez orada", "по запросу": "sörov böyiça",
+    "Так будет выглядеть страница проекта.": "Loyiha sahifasi şunday körinadi.",
+    "Открыть на карте": "Xaritada oçiş", "добавить адрес студии": "studiya manzilini qöşiş",
+    "добавить @ник студии": "studiya @nikini qöşiş", "Время работы": "Iş vaqti", "Соцсети": "Ijtimoiy tarmoqlar", "Telegram-канал @blvcksoundstudio": "Telegram-kanal @blvcksoundstudio", "Telegram-канал": "Telegram-kanal", "по записи": "oldindan yoziliş böyiça"
+  };
+  const embed = /(^|\.)blvcksound\.uz$|github\.io$/.test(location.hostname);   // настоящий сайт, а не просмотр в админке
+  const BACK = {};                                              // на /uz/ разметка уже переведена при сборке — отсюда русский для кнопки RU
+  if (document.documentElement.lang === "uz") for (const k in UZ) if (!(UZ[k] in BACK)) BACK[UZ[k]] = k;
+  const orig = new WeakMap();
+  const btn = document.getElementById("lang");
+  const apply = lang => {
+    const w = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT, n => /^(SCRIPT|STYLE)$/.test(n.parentNode.nodeName) ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT);
+    for (let n = w.nextNode(); n; n = w.nextNode()) {
+      if (!orig.has(n)) { const t = n.nodeValue, k = t.trim(); orig.set(n, BACK[k] ? t.replace(k, () => BACK[k]) : t); }
+      const ru = orig.get(n), key = ru.trim();
+      const uz = XUZ[key] || UZ[key]; n.nodeValue = lang === "uz" && uz ? ru.replace(key, () => uz) : ru;
+    }
+    document.documentElement.lang = lang;
+    document.title = lang === "uz" ? "BLVCKSOUND REC. — Toşkentdagi ovoz yoziş studiyasi" : "BLVCKSOUND REC. — студия звукозаписи в Ташкенте";
+    btn.textContent = lang === "uz" ? "RU" : "UZ"; btn.hreflang = lang === "uz" ? "ru" : "uz"; btn.setAttribute("href", lang === "uz" ? "/" : "/uz/");
+    btn.setAttribute("aria-label", lang === "uz" ? "Язык: русский" : "Til: özbekça");
+  };
+  let lang = "";
+  if (document.documentElement.lang === "uz") lang = "uz";
+  else try { lang = localStorage.getItem("lang") || ""; } catch (e) { lang = ""; }
+  if (!lang) lang = (navigator.language || "").toLowerCase().startsWith("uz") ? "uz" : "ru";
+  apply(lang);
+  document.addEventListener("relang", () => apply(lang));      // анимации добавили свои подписи — перевести и их
+  btn.addEventListener("keydown", e => { if (e.key === " ") { e.preventDefault(); btn.click(); } });
+  btn.addEventListener("click", e => {
+    if (e.ctrlKey || e.metaKey || e.shiftKey) return;           // «открыть в новой вкладке» — как у обычной ссылки
+    e.preventDefault();                                         // язык меняется на месте, адрес — вместе с ним
+    lang = lang === "uz" ? "ru" : "uz";
+    try { localStorage.setItem("lang", lang); } catch (e) {}
+    apply(lang);
+    if (embed) history.replaceState(null, "", (lang === "uz" ? "/uz/" : "/") + location.hash);
+  });
+
+  // Интро-видео: класс intro ставится ещё в <head>, поэтому кнопки и логотип не мелькают до анимации.
+  // В конце (или если вкладку свернули) видео прячется, на его месте — картинка последнего кадра.
+  const v = document.getElementById("intro");
+  const hero = v && v.closest(".hero");
+  if (v && document.documentElement.classList.contains("intro")) {
+    let over = false;
+    const finish = () => {
+      if (over) return; over = true;
+      hero.classList.add("end", "done");
+      v.hidden = true; v.pause();
+    };
+    v.addEventListener("loadeddata", () => {
+      if (over) return;
+      v.hidden = false;
+      v.play().then(() => setTimeout(() => hero.classList.add("done"), 4500)).catch(finish);
+    }, {once: true});
+    v.addEventListener("ended", finish);
+    v.addEventListener("pause", () => { if (!v.ended) finish(); });   // iOS ставит на паузу при сворачивании
+    v.addEventListener("error", finish, true);
+    document.addEventListener("visibilitychange", () => { if (document.hidden) finish(); });
+    setTimeout(() => { if (v.readyState < 2) finish(); }, 4000);       // медленная сеть
+    v.load();
+  }
+
+  // Свой счётчик посещений (админка миксов → «Статистика»): без cookies; сервер недоступен — на сайте ничего не меняется
+  const hit = (e, v) => {
+    if (location.hostname !== "blvcksound.uz" || navigator.webdriver || !navigator.sendBeacon) return;
+    let ref = document.referrer;
+    try { const s = sessionStorage.getItem("ref"); if (s) { ref = s === "-" ? "" : s; sessionStorage.removeItem("ref"); } } catch (x) {}
+    try { ref = ref ? new URL(ref).hostname : ""; } catch (x) { ref = ""; }
+    try { navigator.sendBeacon("https://mix.blvcksound.uz/hit", JSON.stringify({e, v, l: document.documentElement.lang, r: ref, f: new URLSearchParams(location.search).get("from") || ""})); } catch (x) {}
+  };
+  hit("view");
+  document.addEventListener("click", e => {
+    const l = e.target.closest("a[href]"), h = l ? l.getAttribute("href") : "";
+    const v = !l ? "" : l.dataset.yt ? "clip" : h.startsWith("tel:") ? "tel" : l.closest("#ct-row") ? "tg" : h.includes("instagram.com") ? "insta" : h.startsWith("https://t.me/") ? "channel" : h === S.contacts.map ? "map" : "";
+    if (v) hit("click", v);
+  }, true);
+
+  // Все внешние ссылки — в новой вкладке, сайт остаётся открытым
+  for (const l of document.querySelectorAll('a[href^="http"]')) {
+    if (new URL(l.href).origin !== location.origin) { l.target = "_blank"; l.rel = "noopener"; }
+  }
+
+  // Работы: на своём домене видео YouTube открывается прямо на странице, в остальных местах — ссылкой.
+  for (const a of document.querySelectorAll(".work[data-yt]")) {
+    a.addEventListener("click", e => {
+      if (!embed) return;
+      e.preventDefault();
+      if (a.querySelector(".thumb iframe")) return;   // уже играет — не перезапускаем
+      const f = document.createElement("iframe");
+      f.src = "https://www.youtube-nocookie.com/embed/" + a.dataset.yt + "?autoplay=1&rel=0";
+      f.title = a.dataset.title; f.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen"; f.allowFullscreen = true;
+      closeClips(a.querySelector(".thumb")); stopMusic();   // одновременно играет что-то одно: другой клип или музыка останавливаются
+      const th = a.querySelector(".thumb");
+      if (!th.dataset.cover) th.dataset.cover = th.innerHTML;
+      th.replaceChildren(f);
+    });
+  }
+}
+</script>
+<script>
+!function(e,t){"object"==typeof exports&&"undefined"!=typeof module?module.exports=t():"function"==typeof define&&define.amd?define(t):(e=e||self).scrollama=t()}(this,function(){"use strict";function k({id:e,step:t,marginTop:o}){var{index:n,height:t}=t,n=`scrollama__debug-step--${e}-${n}`;let r=document.querySelector(`.${n}`);r=r||function(e){const t=document.createElement("div");t.className=`scrollama__debug-step ${e}`,t.style.position="fixed",t.style.left="0",t.style.width="100%",t.style.zIndex="9999",t.style.borderTop="2px solid black",t.style.borderBottom="2px solid black";const o=document.createElement("p");return o.style.position="absolute",o.style.left="0",o.style.height="1px",o.style.width="100%",o.style.borderTop="1px dashed black",t.appendChild(o),document.body.appendChild(t),t}(n),r.style.top=`${-1*o}px`,r.style.height=`${t}px`,r.querySelector("p").style.top=`${t/2}px`}function M(e){console.error(`scrollama error: ${e}`)}function q(e){return+e.getAttribute("data-scrollama-index")}function O(e){if("string"==typeof e&&0<e.indexOf("px")){var t=+e.replace("px","");return isNaN(t)?(err("offset value must be in 'px' format. Fallback to 0.5."),{format:"percent",value:.5}):{format:"pixels",value:t}}return"number"!=typeof e&&isNaN(+e)?null:(1<e&&err("offset value is greater than 1. Fallback to 1."),e<0&&err("offset value is lower than 0. Fallback to 0."),{format:"percent",value:Math.min(Math.max(0,e),1)})}let A,N,T;function z(e){e=e?e.scrollTop:window.pageYOffset;A!==e&&(A=e,A>N?T="down":A<N&&(T="up"),N=A)}return function(){let r={},i=function(){var t="abcdefghijklmnopqrstuvwxyz",e=Date.now();const o=[];for(let e=0;e<6;e+=1){var n=t[Math.floor(Math.random()*t.length)];o.push(n)}return`${o.join("")}${e}`}(),f=[],p,u,d,h=0,t=!1,g=!1,m=!1,v=!1,n=[];function x(){r={stepEnter:()=>{},stepExit:()=>{},stepProgress:()=>{}},n=[]}function b(e){e&&!t&&$(),!e&&t&&y(),t=e}function s(e,t){var o=q(e);const n=f[o];void 0!==t&&(n.progress=t);t={element:e,index:o,progress:t,direction:T};"enter"===n.state&&r.stepProgress(t)}function o([e]){var t=q(e.target);const o=f[t];e=e.target.offsetHeight;e!==o.height&&(o.height=e,l(o),w(o),E(o))}function a([e]){z(u);var{isIntersecting:t,target:e}=e;(t?function(e){var t=q(e);const o=f[t];e={element:e,index:t,direction:T},o.direction=T,o.state="enter",n[t]||r.stepEnter(e),v&&(n[t]=!0)}:function(e){var t=q(e);const o=f[t];o.state&&(t={element:e,index:t,direction:T},g&&("down"===T&&o.progress<1?s(e,1):"up"===T&&0<o.progress&&s(e,0)),o.direction=T,o.state="exit",r.stepExit(t))})(e)}function c([e]){var t=q(e.target),o=f[t],{isIntersecting:n,intersectionRatio:t,target:e}=e;n&&"enter"===o.state&&s(e,t)}function l({observers:t}){Object.keys(t).map(e=>{t[e].disconnect()})}function y(){f.forEach(l)}function E(e){const t=new ResizeObserver(o);t.observe(e.node),e.observers.resize=t}function w(e){var t=window.innerHeight,o=e.offset||p,n="pixels"===o.format?1:t,r=o.value*n,o=e.height/2-r,n=e.height/2-(t-r),t=`${o}px 0px ${n}px 0px`,r=d;const s=new IntersectionObserver(a,{rootMargin:t,threshold:.5,root:r});s.observe(e.node),e.observers.step=s,m&&k({id:i,step:e,marginTop:o,marginBottom:n})}function e(e){var t=window.innerHeight,o=e.offset||p,n="pixels"===o.format?1:t,n=o.value*n,n=`${-n+e.height}px 0px ${n-t}px 0px`,t=function(e,t){var o=Math.ceil(e/t);const n=[];var r=1/o;for(let e=0;e<o+1;e+=1)n.push(e*r);return n}(e.height,h);const r=new IntersectionObserver(c,{rootMargin:n,threshold:t});r.observe(e.node),e.observers.progress=r}function $(){y(),f.forEach(E),f.forEach(w),g&&f.forEach(e)}const S={};return S.setup=({step:e,parent:t,offset:o=.5,threshold:n=4,progress:r=!1,once:s=!1,debug:i=!1,container:a=void 0,root:c=null})=>{var l;return l=a,A=0,N=0,document.addEventListener("scroll",()=>z(l)),f=([e,t=document]=[e,t],("string"==typeof e?Array.from(t.querySelectorAll(e)):e instanceof Element?[e]:e instanceof NodeList?Array.from(e):e instanceof Array?e:[]).map((e,t)=>({index:t,direction:void 0,height:e.offsetHeight,node:e,observers:{},offset:O(e.dataset.offset),top:function(e){var{top:e}=e.getBoundingClientRect();return e+window.pageYOffset-(document.body.clientTop||0)}(e),progress:0,state:void 0}))),f.length?(g=r,v=s,m=i,h=Math.max(1,+n),p=O(o),u=a,d=c,x(),f.forEach(e=>e.node.setAttribute("data-scrollama-index",e.index)),b(!0)):M("no step elements"),S},S.enable=()=>(b(!0),S),S.disable=()=>(b(!1),S),S.destroy=()=>(b(!1),x(),S),S.resize=()=>($(),S),S.offset=e=>null==e?p.value:(p=O(e),$(),S),S.onStepEnter=e=>("function"==typeof e?r.stepEnter=e:M("onStepEnter requires a function"),S),S.onStepExit=e=>("function"==typeof e?r.stepExit=e:M("onStepExit requires a function"),S),S.onStepProgress=e=>("function"==typeof e?r.stepProgress=e:M("onStepProgress requires a function"),S),S}});
+
+</script>
+<script>
+(() => {
+  const root = document.documentElement, $ = s => document.querySelector(s);
+  const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const PROD = true;                  // на основном сайте: без тестовых кнопок, анимации всегда включены
+  if (PROD && (reduce || !("IntersectionObserver" in window))) return;
+  const panel = document.createElement("div"); panel.className = "fxbar";
+  const badge = document.createElement("button");
+  badge.className = "fxbadge"; badge.type = "button";
+  if (!PROD) { panel.append(badge); document.body.append(panel); }
+  if (reduce || !("IntersectionObserver" in window)) {
+    badge.innerHTML = " · анимации отключены <small>(на устройстве включено «уменьшить движение»)</small>";
+    return;
+  }
+  const label = () => badge.innerHTML = " · анимации: " + (root.classList.contains("fx") ? "вкл ✓" : "выкл") + " <small>нажмите, чтобы сравнить</small>";
+  root.classList.add("fx"); label();
+  badge.addEventListener("click", () => { root.classList.toggle("fx"); label(); });
+
+  // 1) SCROLLYTELLING: страница «рассказывается» прокруткой. Библиотека Scrollama — шаги (подсветка строк, шаги «Клиентам»);
+  //    плавная привязка к прокрутке (появление, параллакс, волна, прогресс) — через общую функцию update().
+  const scrollWave = true;
+  const clamp = (v, a = 0, b = 1) => Math.max(a, Math.min(b, v));
+  const hero = $(".hero");
+
+  // полоса прогресса и точки глав
+  const bar = document.createElement("div"); bar.className = "sbar"; bar.setAttribute("aria-hidden", "true");
+  const dotsNav = document.createElement("nav"); dotsNav.className = "sdots"; dotsNav.setAttribute("aria-label", "Разделы страницы");
+  const chapters = [["services", "Услуги"], ["works", "Работы"], ["studio", "Студия"], ["clients", "Клиентам"], ["contact", "Контакты"]];
+  dotsNav.innerHTML = chapters.map(([id, t]) => `<a href="#${id}" data-ch="${id}"><span>${t}</span><i></i></a>`).join("");
+  document.body.append(bar, dotsNav);
+  const dotEls = [...dotsNav.querySelectorAll("a")];
+  const secEls = chapters.map(([id]) => document.getElementById(id));
+
+  // что «приезжает» вместе с прокруткой (--p: 0 → 1 по мере появления)
+  const scrub = [...document.querySelectorAll(".band h2, .band .lead, .sub, .pkg, .plist li, .work, .mp, .facts>div, #contact .row")].filter(e => !e.closest(".hero"));
+  scrub.forEach(e => e.setAttribute("data-s", ""));
+  const works = [...document.querySelectorAll(".work")];
+
+  // студия: слева закреплённый заголовок, справа список (на узких экранах — обычной колонкой)
+  const studioBox = $("#studio .wrap > div");
+  if (studioBox) {
+    const stick = document.createElement("div"); stick.className = "stick";
+    stick.append(studioBox.querySelector("h2"), studioBox.querySelector(".lead"));
+    studioBox.prepend(stick);
+  }
+
+  // «Клиентам»: плеер закреплён, шаги меняют его состояние
+  const player = $(".player"), pills = player ? [...player.querySelectorAll(".pill")] : [];
+  const stepsBox = $(".steps");
+  const setStep = i => { pills.forEach((p, k) => p.classList.toggle("lit", k === i)); player.dataset.step = i; };
+  // кнопки плеера ведут к своему шагу: «Слушать» → 1, «Скачать WAV» → 2, «Приватный» → 3
+  pills.forEach((p, k) => {
+    p.setAttribute("role", "button"); p.tabIndex = 0;
+    const go = () => {
+      const li = stepsBox && stepsBox.children[k];
+      if (!li || !root.classList.contains("fx")) return;
+      scrollTo({top: scrollY + li.getBoundingClientRect().top - innerHeight * .5 + 2, behavior: "smooth"});
+    };
+    p.addEventListener("click", go);
+    p.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); go(); } });
+  });
+  const gears = [...document.querySelectorAll(".gear li")];
+  const waveEl = $("#wave"), wbars = waveEl ? [...waveEl.children] : [];
+  let lastHead = -1;
+
+  let vh = innerHeight, ticking = false;
+  const update = () => {
+    ticking = false;
+    const y = scrollY, doc = document.documentElement.scrollHeight - vh;
+    bar.style.transform = "scaleX(" + (doc > 0 ? clamp(y / doc) : 0).toFixed(4) + ")";
+    if (hero) hero.style.setProperty("--hp", clamp(y / Math.max(1, hero.offsetHeight * .85)).toFixed(3));
+    // читаем все положения, потом пишем (без «дёргания» раскладки)
+    const rs = scrub.map(e => e.getBoundingClientRect());
+    const ws = works.map(e => e.getBoundingClientRect());
+    const gs = gears.map(e => e.getBoundingClientRect());
+    const sr = stepsBox ? stepsBox.getBoundingClientRect() : null;
+    const secTops = secEls.map(e => e ? e.getBoundingClientRect().top : 1e9);
+    scrub.forEach((e, i) => {
+      const r = rs[i];
+      if (r.top > vh * 1.2) { if (e.__p !== 0) { e.__p = 0; e.style.setProperty("--p", 0); } return; }
+      const p = +clamp((vh * .94 - r.top) / (vh * .26)).toFixed(3);
+      if (e.__p !== p) { e.__p = p; e.style.setProperty("--p", p); }
+    });
+    works.forEach((e, i) => e.style.setProperty("--q", clamp((ws[i].top + ws[i].height / 2) / vh).toFixed(3)));
+    gears.forEach((e, i) => {                                      // свечение плавно растёт к центру экрана и гаснет от него
+      const d = Math.abs(gs[i].top + gs[i].height / 2 - vh * .5) / (vh * .22);
+      const t = clamp(1 - d), g = +(t * t * (3 - 2 * t)).toFixed(3);
+      if (e.__g !== g) { e.__g = g; e.style.setProperty("--g", g); }
+    });
+    if (wbars.length && sr) {                                      // маркер воспроизведения едет вместе с прокруткой шагов
+      const head = Math.round(clamp((vh * .6 - sr.top) / Math.max(1, sr.height)) * wbars.length);
+      if (head !== lastHead) { lastHead = head; wbars.forEach((b, i) => b.classList.toggle("on", i < head)); }
+    }
+    let act = -1; secTops.forEach((t, i) => { if (t < vh * .45) act = i; });
+    dotEls.forEach((a, i) => a.classList.toggle("act", i === act));
+  };
+  const queue = () => { if (!ticking) { ticking = true; requestAnimationFrame(update); } };
+  addEventListener("scroll", queue, {passive: true});
+  addEventListener("resize", () => { vh = innerHeight; queue(); });
+
+  // Scrollama: шаги «Клиентам» (оборудование светится плавно в update())
+  const sc2 = scrollama();
+  if (player) {
+    setStep(0);
+    sc2.setup({step: ".steps li", offset: .62})
+      .onStepEnter(r => { r.element.classList.add("on"); setStep(r.index); }).onStepExit(r => r.element.classList.remove("on"));
+  }
+  const relayout = () => { sc2.resize(); queue(); };
+  addEventListener("resize", relayout); addEventListener("load", relayout);
+  update();
+  document.dispatchEvent(new Event("relang"));             // подписи глав добавлены после перевода страницы
+
+
+  // касание строки тарифа/оборудования на телефоне: плавно выделить, через 1.6 с плавно снять
+  if (!matchMedia("(hover:hover)").matches) {
+    let cur = null, tm = 0;
+    const off = () => { if (cur) cur.classList.remove("tap"); cur = null; };
+    const tap = e => {
+      const li = e.target.closest(".plist li, .gear li");
+      if (li === cur) return;
+      off(); clearTimeout(tm);
+      if (li) { cur = li; li.classList.add("tap"); tm = setTimeout(off, 1600); }
+    };
+    document.addEventListener("click", tap);
+    document.querySelectorAll(".plist li, .gear li").forEach(li => li.addEventListener("click", () => {}));   // iOS: делает строку «кликабельной»
+  }
+
+  // 2) Шапка и активный раздел
+  const hdr = $("header");
+  const onScroll = () => hdr.classList.toggle("scrolled", scrollY > 40);
+  addEventListener("scroll", onScroll, {passive: true}); onScroll();
+  const links = new Map([...document.querySelectorAll("nav ul a")].map(a => [a.getAttribute("href").slice(1), a]));
+  const so = new IntersectionObserver(es => {
+    for (const e of es) if (e.isIntersecting) for (const [id, a] of links) a.classList.toggle("act", id === e.target.id);
+  }, {rootMargin: "-45% 0px -50% 0px"});
+  for (const id of links.keys()) { const s = document.getElementById(id); if (s) so.observe(s); }
+
+  // 3) Волна: вырастает, затем «играет», маркер воспроизведения бежит
+  const wave = $("#wave");
+  if (wave) {
+    const bars = [...wave.children];
+    bars.forEach((b, i) => {
+      b.style.setProperty("--i", i);
+      b.style.setProperty("--s", (.5 + .45 * Math.abs(Math.sin(i * 1.7))).toFixed(2));
+      b.style.setProperty("--t", (1.1 + (i % 5) * .17).toFixed(2) + "s");
+    });
+    let head = 21, timer = null;
+    const tick = () => { bars.forEach((b, i) => b.classList.toggle("on", i < head)); head = (head + 1) % (bars.length + 1); };
+    new IntersectionObserver(es => {
+      const vis = es[0].isIntersecting;
+      if (vis) { wave.classList.add("in"); setTimeout(() => wave.classList.add("play"), 1800); if (!timer && !scrollWave) timer = setInterval(tick, 150); }
+      else { clearInterval(timer); timer = null; }
+    }, {threshold: .3}).observe(wave);
+  }
+
+  // 4) Цены «набегают» до значения
+  const NUM = /\d[\d\u00a0 ]*\d|\d/;
+  const count = el => {
+    const n = [...el.childNodes].find(x => x.nodeType === 3 && NUM.test(x.nodeValue));
+    if (!n) return;
+    const t0 = n.nodeValue, m = t0.match(NUM)[0], target = parseInt(m.replace(/\D/g, ""), 10);
+    const sep = m.includes("\u00a0") ? "\u00a0" : " ", L = root.lang, start = performance.now();
+    const fmt = v => String(v).replace(/\B(?=(\d{3})+(?!\d))/g, sep);
+    const frame = now => {
+      if (root.lang !== L || !n.isConnected) return;               // язык сменили — текст уже выставлен переключателем
+      const p = Math.min(1, (now - start) / 1100);
+      n.nodeValue = p < 1 ? t0.replace(m, fmt(Math.round(target * (1 - Math.pow(1 - p, 3))))) : t0;
+      if (p < 1) requestAnimationFrame(frame);
+    };
+    frame(start);
+  };
+  const co = new IntersectionObserver(es => {
+    for (const e of es) if (e.isIntersecting) { co.unobserve(e.target); if (root.classList.contains("fx")) count(e.target); }
+  }, {threshold: .12, rootMargin: "0px 0px -6% 0px"});
+  document.querySelectorAll(".pkg .price, .plist em").forEach(e => co.observe(e));
+
+  // 5) Свечение под курсором (только мышь)
+  if (matchMedia("(hover:hover) and (pointer:fine)").matches) {
+    addEventListener("pointermove", e => {
+      const c = e.target.closest && e.target.closest(".pkg, .svc>div, .player");
+      if (!c) return;
+      const r = c.getBoundingClientRect();
+      c.style.setProperty("--mx", (e.clientX - r.left) + "px"); c.style.setProperty("--my", (e.clientY - r.top) + "px");
+    }, {passive: true});
+  }
+
+  // 6) Смена языка: текст проявляется, а не мигает
+  $("#lang").addEventListener("click", () => {
+    if (!root.classList.contains("fx")) return;
+    for (const t of [$("main"), $("nav")]) t.animate([{opacity: 0, transform: "translateY(6px)"}, {opacity: 1, transform: "none"}], {duration: 380, easing: "ease-out"});
+  });
+})();
+</script>
+<script>
+(() => {
+  // ПАРАЛЛАКС: слои движутся с разной скоростью относительно прокрутки. Отдельная кнопка вкл/выкл (класс html.px).
+  const root = document.documentElement, $ = s => document.querySelector(s);
+  const cfg = {"skip": [".stick", ".player", ".steps", "#works .sub"], "noCta": true, "factsWhole": true, "prod": true};
+  const bar = $(".fxbar");
+  if ((!bar && !cfg.prod) || !root.classList.contains("fx") || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  const btn = document.createElement("button"); btn.className = "fxbadge"; btn.type = "button"; if (!cfg.prod) bar.append(btn);
+  const label = () => btn.textContent = "параллакс: " + (root.classList.contains("px") ? "вкл ✓" : "выкл");
+
+  const small = matchMedia("(max-width:760px)");
+  const clamp = (v, m) => Math.max(-m, Math.min(m, v));
+  const skip = el => el.closest(".hero") || (cfg.skip || []).some(q => el.closest(q));
+  const items = [];
+  const reg = (q, sp, max = 70) => document.querySelectorAll(q).forEach((el, i) => {
+    if (skip(el)) return;
+    el.setAttribute("data-px", "");
+    items.push({el, v: "--py", s: typeof sp === "function" ? sp(i) : sp, max, last: 1e9});
+  });
+  // положительная скорость — слой «отстаёт» (кажется дальше), отрицательная — «обгоняет» (ближе)
+  reg(".band h2", .07, 30);
+  reg(".band .lead", .05, 24);
+  reg(".sub", .05);
+  reg(".pkg", i => i % 2 ? .07 : -.04);
+  reg(".work", i => [.06, -.04, .09][i % 3]);
+  reg(".steps li", i => [.04, -.035, .05][i % 3]);
+  reg(".player", .06);
+  if (cfg.factsWhole) reg(".facts", .05);                 // контакты одной плоскостью — строка не «ломается»
+  else reg(".facts>div", i => i % 2 ? .06 : -.035);
+  document.querySelectorAll(".work").forEach(el => items.push({el, v: "--iy", img: true, last: 1e9}));   // обложки внутри рамок
+  const words = {services: "RECORD", works: "RELEASE", studio: "STUDIO", clients: "MIXES", contact: "BOOK"};
+  document.querySelectorAll(".band").forEach(el => {                                                     // огромные слова на заднем плане
+    el.dataset.word = words[el.id] || "";
+    items.push({el, v: "--bw", s: .36, max: 230, last: 1e9});
+  });
+
+  // положения считаем по offsetTop — он не зависит от сдвигов, поэтому нет «дрожания»
+  const docY = el => { let y = 0; for (; el; el = el.offsetParent) y += el.offsetTop; return y; };
+  const hero = $(".hero"), stage = $(".hero .stage");
+  let hH = 0, ticking = false;
+  const measure = () => {
+    for (const it of items) {
+      const t = it.img ? it.el.querySelector(".thumb") : null;
+      it.top = docY(it.el); it.h = it.el.offsetHeight; it.th = t ? t.offsetHeight : 0;
+    }
+    hH = stage ? stage.offsetHeight : 0;
+    queue();
+  };
+  const update = () => {
+    ticking = false;
+    if (!root.classList.contains("px")) return;
+    const y = scrollY, vh = innerHeight, k = small.matches ? .6 : 1;
+    for (const it of items) {
+      const c = it.top + it.h / 2 - y;
+      if (c < -vh || c > 2 * vh) continue;
+      const v = it.img ? (.5 - c / vh) * .2 * it.th : clamp((vh / 2 - c) * it.s * k, it.max);
+      if (Math.abs(v - it.last) > .3) { it.last = v; it.el.style.setProperty(it.v, v.toFixed(1) + "px"); }
+    }
+    if (hero) {
+      hero.style.setProperty("--hy", Math.min(y * .26 * k, hH * .1).toFixed(1) + "px");
+      if (!cfg.noCta) hero.style.setProperty("--cy", (-Math.min(y * .14 * k, 70)).toFixed(1) + "px");
+    }
+  };
+  const queue = () => { if (!ticking) { ticking = true; requestAnimationFrame(update); } };
+  const clear = () => {                                           // выключили — вернуть обычное положение
+    for (const it of items) { it.el.style.removeProperty(it.v); it.last = 1e9; }
+    if (hero) for (const n of ["--hy", "--cy"]) hero.style.removeProperty(n);
+  };
+  btn.addEventListener("click", () => {
+    if (root.classList.toggle("px")) measure(); else clear();
+    label();
+  });
+  addEventListener("scroll", queue, {passive: true});
+  addEventListener("resize", measure);
+  addEventListener("load", measure);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(measure);
+  if ("ResizeObserver" in window) new ResizeObserver(() => requestAnimationFrame(measure)).observe(document.body);
+  const lang = $("#lang"); if (lang) lang.addEventListener("click", () => setTimeout(measure, 60));
+  root.classList.add("px"); label(); measure();                  // по умолчанию включён
+})();
+</script>
+</body>
+</html>
